@@ -1,0 +1,17 @@
+{
+  "buildCommand": "",
+  "outputDirectory": ".",
+  "rewrites": [
+    { "source": "/compendio", "destination": "/sistema-financiero-mexicano.html" },
+    { "source": "/glosario", "destination": "/glosario.html" },
+    { "source": "/recursos", "destination": "/recursos.html" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=3600, stale-while-revalidate=86400" }
+      ]
+    }
+  ]
+}
